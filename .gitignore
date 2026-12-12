@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# OSE daily reports (~1.5 GB); re-download with scripts/fetch_ose_daily.py
+data/raw/ose_daily/
+# Nikkei index data: personal/internal use only under Nikkei's terms, not
+# redistributable. Download it yourself (README, "Data to download").
+data/raw/nikkei_stock_average_*.csv
+data/interim/nikkei225_daily.csv
+data/interim/nikkei_dividend_indices.csv
